@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/bitbyte08/Documents/FPGA/Subtractor/FullSubtractor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FullSubtractor
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/bitbyte08/Documents/FPGA/Subtractor/HalfSubtractor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module HalfSubtractor
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/bitbyte08/Documents/FPGA/Subtractor/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/bitbyte08/Documents/FPGA/Subtractor/Subtractor.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

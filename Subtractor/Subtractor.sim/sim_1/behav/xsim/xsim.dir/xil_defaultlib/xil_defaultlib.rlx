@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/bitbyte08/Documents/FPGA/Subtractor/FullSubtractor.v,1776828616,verilog,,/home/bitbyte08/Documents/FPGA/Subtractor/HalfSubtractor.v,,FullSubtractor,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
+/home/bitbyte08/Documents/FPGA/Subtractor/HalfSubtractor.v,1776831762,verilog,,/home/bitbyte08/Documents/FPGA/Subtractor/testbench.v,,HalfSubtractor,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
+/home/bitbyte08/Documents/FPGA/Subtractor/Subtractor.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+/home/bitbyte08/Documents/FPGA/Subtractor/testbench.v,1776832049,verilog,,,,testbench,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
