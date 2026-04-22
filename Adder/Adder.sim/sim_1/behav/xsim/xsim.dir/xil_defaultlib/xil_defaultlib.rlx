@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov 14 2025
+12:36:23
+/home/bitbyte08/Documents/FPGA/Adder/Adder.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+/home/bitbyte08/Documents/FPGA/Adder/FullAdder.v,1776827515,verilog,,/home/bitbyte08/Documents/FPGA/Adder/HalfAdder.v,,FullAdder,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
+/home/bitbyte08/Documents/FPGA/Adder/HalfAdder.v,1776827079,verilog,,/home/bitbyte08/Documents/FPGA/Adder/testbench.v,,HalfAdder,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
+/home/bitbyte08/Documents/FPGA/Adder/testbench.v,1776827751,verilog,,,,testbench,,,../../../../../../../Xilinx/2025.2/data/rsb/busdef,,,,,
